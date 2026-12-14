@@ -110,6 +110,16 @@
       "source": "/m/lv-x-timberland.html",
       "destination": "/m/timberland-collaboration",
       "permanent": true
+    },
+    {
+      "source": "/m/nike-p6000",
+      "destination": "/m/nike-running",
+      "permanent": true
+    },
+    {
+      "source": "/m/nike-p6000.html",
+      "destination": "/m/nike-running",
+      "permanent": true
     }
   ]
 }
