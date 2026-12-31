@@ -42,6 +42,26 @@
   ],
   "redirects": [
     {
+      "source": "/m/gucci-femme",
+      "destination": "/m/gucci-maroquinerie",
+      "permanent": true
+    },
+    {
+      "source": "/m/gucci-femme.html",
+      "destination": "/m/gucci-maroquinerie",
+      "permanent": true
+    },
+    {
+      "source": "/m/louis-vuitton-homme",
+      "destination": "/m/louis-vuitton-maroquinerie",
+      "permanent": true
+    },
+    {
+      "source": "/m/louis-vuitton-homme.html",
+      "destination": "/m/louis-vuitton-maroquinerie",
+      "permanent": true
+    },
+    {
       "source": "/m/louis-vuitton-x-timberland",
       "destination": "/m/timberland-collaboration",
       "permanent": true
@@ -119,6 +139,16 @@
     {
       "source": "/m/nike-p6000.html",
       "destination": "/m/nike-running",
+      "permanent": true
+    },
+    {
+      "source": "/m/prada-femme",
+      "destination": "/m/prada-maroquinerie",
+      "permanent": true
+    },
+    {
+      "source": "/m/prada-femme.html",
+      "destination": "/m/prada-maroquinerie",
       "permanent": true
     }
   ]
